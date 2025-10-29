@@ -1,0 +1,10 @@
+Open three terminals in vs code
+1st Terminal -->    cd"C:\Redis-x64-3.0.504"        -->"path of the redis server"
+.\redis-server.exe    -->to start the redis server
+2nd Terminal -->    cd"C:\Redis-x64-3.0.504"        -->"path of the redis server"
+.\redis-cli.exe       -->for client
+3rd Terminal -->    node server.js
+
+
+if redis is not installed in your system kindly use this link to  download:
+https://github.com/microsoftarchive/redis/releases   -->Redis-x64-3.0.504.msi
